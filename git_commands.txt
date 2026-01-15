@@ -19,4 +19,7 @@
 20 git restore testing.py
 21 git status
 22 git remote add origin https://github.com/aiSynergy37/github-for-devops.git
+
 23 git remote -v
+
+This is new changes
